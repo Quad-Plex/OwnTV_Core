@@ -65,6 +65,7 @@ class PlaybackSession(
     private val context: Context,
     private val focusPolicy: FocusPolicy = FocusPolicy.DUCK,
     private val pauseWhenOutputDisconnects: Boolean = false,
+    private val seekOnStandaloneSkip: Boolean = false,
 ) {
 
     /** What losing audio focus transiently should do to playback. See the class doc. */
@@ -289,8 +290,18 @@ class PlaybackSession(
             override fun onRewind() = withEngine {
                 if (!it.isLiveContent) it.seekBy(-it.seekStepMs.value)
             }
-            override fun onSkipToNext() = withEngine { it.next() }
-            override fun onSkipToPrevious() = withEngine { if (it.isLiveContent) livePrevious?.invoke() else it.previous() }
+            override fun onSkipToNext() = skip(forward = true)
+            override fun onSkipToPrevious() = skip(forward = false)
+
+            private fun skip(forward: Boolean) = withEngine {
+                val seek = it.nav.value.skipSeekMs(seekOnStandaloneSkip, it.isLiveContent, forward, it.seekStepMs.value)
+                when {
+                    seek != null -> it.seekBy(seek)
+                    forward -> it.next()
+                    it.isLiveContent -> livePrevious?.invoke()
+                    else -> it.previous()
+                }
+            }
         })
     }
 
@@ -517,4 +528,11 @@ class PlaybackSession(
             AudioManager.MODE_RINGTONE, AudioManager.MODE_IN_CALL, AudioManager.MODE_IN_COMMUNICATION,
         )
     }
+}
+
+// Some phones expose only Previous and Next in their media panel, even for one film.
+internal fun NavState.skipSeekMs(enabled: Boolean, live: Boolean, forward: Boolean, stepMs: Long): Long? = when {
+    !enabled || live || hasPrev || hasNext -> null
+    forward -> stepMs
+    else -> -stepMs
 }
