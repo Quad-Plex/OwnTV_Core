@@ -35,6 +35,11 @@
 
 ### 🐛 Fixes
 
+- **🎚️ Saved zoom and volume counts and resets follow the active profile**
+- **🔊 The audio menu explains when tunneling prevents a saved delay from taking effect**
+- **⏸️ A manual pause or title change cancels automatic resume after an interruption**
+- **📡 Live playback waits briefly for the local player to stop before casting**
+- **📺 Correct Prefer SDR and custom DNS help for both players**
 - **🎬 Stalker films: the film's file is linked first, as a MAG box does (ahXN00/OwnTV#390)**
 - **🎞️ Stalker films and episodes: a file listed with its storage URL is linked by its file id (ahXN00/OwnTV#397)** (rebuilt from community PR #98 by @imom39a)
 - **📺 Stalker episodes of a film-catalogue show: the episode number is sent with its file, so they no longer play HTTP 404 (ahXN00/OwnTV#403)** (rebuilt from community PR #102 by @imom39a)

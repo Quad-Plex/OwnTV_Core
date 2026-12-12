@@ -76,6 +76,9 @@ have numbers that can disagree.
 ## ✨ What's inside
 
 ### 🎬 Playback (`:player-core`)
+- Saved zoom and volume belong to the active profile. All profiles share each stream’s audio
+  correction. Output-specific delays stay on the device.
+- Both engines support Prefer SDR. ExoPlayer uses the app’s DNS settings and mpv uses system DNS.
 - **Dual engine** — libmpv (FFmpeg) for maximum codec compatibility, ExoPlayer (Media3) for
   near-instant Live TV, with an automatic fallback ladder between them
 - **Every sound format on both engines** — ExoPlayer falls back to the FFmpeg that ships with the mpv
