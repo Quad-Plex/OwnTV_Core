@@ -476,9 +476,9 @@
     <string name="settings_reset_saved_volume_confirm">Zresetować zapisaną głośność?</string>
     <string name="settings_reset_saved_volume_confirm_description">Każdy kanał, film i odcinek wróci do domyślnej głośności. Zapisane ustawienia powiększenia zostaną zachowane. Pojedynczą pozycję zawsze możesz ustawić ponownie w odtwarzaczu.</string>
     <string name="settings_reset_saved_audio_delay">Resetuj zapisaną synchronizację A/V</string>
-    <string name="settings_reset_saved_audio_delay_description">Wybranie „Zapamiętaj to opóźnienie” w odtwarzaczu zapisuje synchronizację dźwięku dla tego kanału, filmu lub odcinka. Reset sprawia, że wszystko znów podąża za ustawieniem powyżej.</string>
+    <string name="settings_reset_saved_audio_delay_description">Wspólne dla wszystkich profili. Wybranie „Zapamiętaj to opóźnienie” w odtwarzaczu zapisuje synchronizację dźwięku dla tego kanału, filmu lub odcinka. Reset sprawia, że wszystko znów podąża za ustawieniem powyżej.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Zresetować zapisaną synchronizację A/V?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Każdy kanał, film i odcinek wraca do synchronizacji dźwięku powyżej. Zapisane powiększenie i głośność zostają zachowane. Pojedynczą wartość zawsze możesz ustawić ponownie z odtwarzacza.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Wspólne dla wszystkich profili. Każdy kanał, film i odcinek wraca do synchronizacji dźwięku powyżej. Zapisane powiększenie i głośność zostają zachowane. Pojedynczą wartość zawsze możesz ustawić ponownie z odtwarzacza.</string>
     <string name="settings_seek_step">Krok przewijania</string>
     <string name="settings_seek_step_description">O ile przewijanie do tyłu i do przodu przeskakuje w filmie lub odcinku.</string>
     <string name="settings_vod_buffer">Bufor filmów</string>
@@ -1573,7 +1573,7 @@
     <string name="settings_line_leveling">Każdy kanał tak samo głośno</string>
     <string name="settings_line_audio_sync">Przesuń dźwięk wcześniej lub później</string>
     <string name="settings_line_output_audio_delay">Dodatkowe opóźnienie dla bieżącego wyjścia</string>
-    <string name="settings_line_saved_audio_sync">Opóźnienia zapamiętane w odtwarzaczu</string>
+    <string name="settings_line_saved_audio_sync">Wspólne dla wszystkich profili</string>
     <string name="settings_line_audio_lang">Odtwarza tę ścieżkę, gdy strumień ją ma</string>
     <string name="settings_line_sub_lang">Włącz napisy w tym języku</string>
     <string name="settings_line_sub_style">Rozmiar, kolor, położenie, tło</string>

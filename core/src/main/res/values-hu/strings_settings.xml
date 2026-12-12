@@ -524,9 +524,9 @@
     <string name="settings_reset_saved_volume_confirm">Visszaállítod a mentett hangerőt?</string>
     <string name="settings_reset_saved_volume_confirm_description">Minden csatorna, film és epizód visszatér az alapértelmezett hangerőhöz. A mentett nagyítási beállítások megmaradnak. Bármikor beállíthatsz újra egyedit a lejátszóból.</string>
     <string name="settings_reset_saved_audio_delay">Mentett hangszinkron visszaállítása</string>
-    <string name="settings_reset_saved_audio_delay_description">Ha a lejátszóban a „Jegyezze meg ezt a késleltetést” lehetőséget választod, a hangszinkron elmentődik az adott csatornához, filmhez vagy epizódhoz. A visszaállítás után minden újra a fenti beállítást követi.</string>
+    <string name="settings_reset_saved_audio_delay_description">Minden profilra érvényes. Ha a lejátszóban a „Jegyezze meg ezt a késleltetést” lehetőséget választod, a hangszinkron elmentődik az adott csatornához, filmhez vagy epizódhoz. A visszaállítás után minden újra a fenti beállítást követi.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Visszaállítod a mentett hangszinkront?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Minden csatorna, film és epizód visszatér a fenti hangszinkronhoz. A mentett nagyítási és hangerő-beállítások megmaradnak. Bármikor beállíthatsz újra egyedit a lejátszóból.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Minden profilra érvényes. Minden csatorna, film és epizód visszatér a fenti hangszinkronhoz. A mentett nagyítási és hangerő-beállítások megmaradnak. Bármikor beállíthatsz újra egyedit a lejátszóból.</string>
     <string name="settings_seek_step">Tekerés lépésköze</string>
     <string name="settings_seek_step_description">Mennyit ugrik a vissza- és az előretekerés egy filmben vagy epizódban.</string>
     <string name="settings_vod_buffer">Filmpuffer</string>
@@ -1517,7 +1517,7 @@
     <string name="settings_line_leveling">Minden csatorna ugyanolyan hangos</string>
     <string name="settings_line_audio_sync">A hang előbbre vagy későbbre tolása</string>
     <string name="settings_line_output_audio_delay">Extra késleltetés az aktuális kimenethez</string>
-    <string name="settings_line_saved_audio_sync">A lejátszóban megjegyzett késleltetések</string>
+    <string name="settings_line_saved_audio_sync">Minden profilra érvényes</string>
     <string name="settings_line_audio_lang">Ezt a sávot játssza, ha az adásban van</string>
     <string name="settings_line_sub_lang">Feliratok bekapcsolása ezen a nyelven</string>
     <string name="settings_line_sub_style">Méret, szín, pozíció, háttér</string>

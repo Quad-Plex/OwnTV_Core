@@ -474,9 +474,9 @@
     <string name="settings_reset_saved_volume_confirm">Réinitialiser le volume enregistré ?</string>
     <string name="settings_reset_saved_volume_confirm_description">Chaque chaîne, film et épisode revient au volume par défaut. Les réglages de zoom enregistrés sont conservés. Vous pouvez à tout moment régler un élément précis depuis le lecteur.</string>
     <string name="settings_reset_saved_audio_delay">Réinitialiser la synchronisation A/V enregistrée</string>
-    <string name="settings_reset_saved_audio_delay_description">Choisir « Mémoriser ce décalage » dans le lecteur enregistre la synchronisation audio pour cette chaîne, ce film ou cet épisode. La réinitialisation fait de nouveau suivre le paramètre ci-dessus à tout le monde.</string>
+    <string name="settings_reset_saved_audio_delay_description">Commun à tous les profils. Choisir « Mémoriser ce décalage » dans le lecteur enregistre la synchronisation audio pour cette chaîne, ce film ou cet épisode. La réinitialisation fait de nouveau suivre le paramètre ci-dessus à tout le monde.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Réinitialiser la synchronisation A/V enregistrée ?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Chaque chaîne, film et épisode revient à la synchronisation audio ci-dessus. Le zoom et le volume enregistrés sont conservés. Vous pouvez toujours en régler un individuellement depuis le lecteur.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Commun à tous les profils. Chaque chaîne, film et épisode revient à la synchronisation audio ci-dessus. Le zoom et le volume enregistrés sont conservés. Vous pouvez toujours en régler un individuellement depuis le lecteur.</string>
     <string name="settings_seek_step">Pas d’avance</string>
     <string name="settings_seek_step_description">De combien le retour et l’avance sautent dans un film ou un épisode.</string>
     <string name="settings_vod_buffer">Mémoire tampon des films</string>
@@ -1545,7 +1545,7 @@
     <string name="settings_line_leveling">Toutes les chaînes au même volume</string>
     <string name="settings_line_audio_sync">Avancer ou retarder le son</string>
     <string name="settings_line_output_audio_delay">Délai en plus pour la sortie actuelle</string>
-    <string name="settings_line_saved_audio_sync">Les décalages mémorisés dans le lecteur</string>
+    <string name="settings_line_saved_audio_sync">Commun à tous les profils</string>
     <string name="settings_line_audio_lang">Lit cette piste quand le flux la propose</string>
     <string name="settings_line_sub_lang">Activer les sous-titres dans cette langue</string>
     <string name="settings_line_sub_style">Taille, couleur, position, fond</string>

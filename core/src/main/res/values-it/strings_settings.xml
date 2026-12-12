@@ -474,9 +474,9 @@
     <string name="settings_reset_saved_volume_confirm">Reimpostare il volume salvato?</string>
     <string name="settings_reset_saved_volume_confirm_description">Ogni canale, film ed episodio torna al volume predefinito. Le impostazioni di zoom salvate vengono mantenute. Puoi sempre impostare di nuovo un singolo titolo dal player.</string>
     <string name="settings_reset_saved_audio_delay">Reimposta la sincronizzazione A/V salvata</string>
-    <string name="settings_reset_saved_audio_delay_description">Scegliendo \'Ricorda questo ritardo\' nel player, la sincronizzazione audio viene salvata per quel canale, film o episodio. Reimposta fa tornare tutto all\'impostazione qui sopra.</string>
+    <string name="settings_reset_saved_audio_delay_description">Condiviso da tutti i profili. Scegliendo \'Ricorda questo ritardo\' nel player, la sincronizzazione audio viene salvata per quel canale, film o episodio. Reimposta fa tornare tutto all\'impostazione qui sopra.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Reimpostare la sincronizzazione A/V salvata?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Ogni canale, film ed episodio torna alla sincronizzazione audio qui sopra. Lo zoom e il volume salvati vengono mantenuti. Puoi sempre reimpostarne uno singolo dal player.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Condiviso da tutti i profili. Ogni canale, film ed episodio torna alla sincronizzazione audio qui sopra. Lo zoom e il volume salvati vengono mantenuti. Puoi sempre reimpostarne uno singolo dal player.</string>
     <string name="settings_seek_step">Passo di avanzamento</string>
     <string name="settings_seek_step_description">Di quanto saltano avanti e indietro i comandi in un film o in un episodio.</string>
     <string name="settings_vod_buffer">Buffer dei film</string>
@@ -1545,7 +1545,7 @@
     <string name="settings_line_leveling">Ogni canale allo stesso volume</string>
     <string name="settings_line_audio_sync">Anticipa o ritarda l’audio</string>
     <string name="settings_line_output_audio_delay">Ritardo extra per l’uscita attuale</string>
-    <string name="settings_line_saved_audio_sync">Ritardi memorizzati nel lettore</string>
+    <string name="settings_line_saved_audio_sync">Condiviso da tutti i profili</string>
     <string name="settings_line_audio_lang">Riproduce questa traccia quando il flusso la contiene</string>
     <string name="settings_line_sub_lang">Attiva i sottotitoli in questa lingua</string>
     <string name="settings_line_sub_style">Dimensione, colore, posizione, sfondo</string>

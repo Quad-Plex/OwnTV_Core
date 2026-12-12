@@ -524,9 +524,9 @@
     <string name="settings_reset_saved_volume_confirm">دەنگی پاشەکەوتکراو ڕێک بخرێتەوە؟</string>
     <string name="settings_reset_saved_volume_confirm_description">هەموو کەناڵ، فیلم و ئەڵقەیەک دەگەڕێتەوە بۆ دەنگی بنەڕەتی. ڕێکخستنە پاشەکەوتکراوەکانی زووم دەمێننەوە. هەر کاتێک دەتوانیت یەکێکیان لە لێدەرەوە دووبارە دابنێیت.</string>
     <string name="settings_reset_saved_audio_delay">ڕێکخستنەوەی هاوکاتیی دەنگی پاشەکەوتکراو</string>
-    <string name="settings_reset_saved_audio_delay_description">هەڵبژاردنی ‘Remember this delay’ لە لێدەردا هاوکاتیی دەنگ بۆ ئەو کەناڵ، فیلم یان ئەڵقەیە پاشەکەوت دەکات. ڕێکخستنەوە وا دەکات هەموو شتێک دووبارە شوێن ڕێکخستنی سەرەوە بکەوێت.</string>
+    <string name="settings_reset_saved_audio_delay_description">هاوبەشە بۆ هەموو پرۆفایلەکان. هەڵبژاردنی ‘Remember this delay’ لە لێدەردا هاوکاتیی دەنگ بۆ ئەو کەناڵ، فیلم یان ئەڵقەیە پاشەکەوت دەکات. ڕێکخستنەوە وا دەکات هەموو شتێک دووبارە شوێن ڕێکخستنی سەرەوە بکەوێت.</string>
     <string name="settings_reset_saved_audio_delay_confirm">هاوکاتیی دەنگی پاشەکەوتکراو ڕێک بخرێتەوە؟</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">هەموو کەناڵ، فیلم و ئەڵقەیەک دەگەڕێتەوە بۆ هاوکاتیی دەنگی سەرەوە. ڕێکخستنە پاشەکەوتکراوەکانی زووم و دەنگ دەمێننەوە. هەر کاتێک دەتوانیت یەکێکیان لە لێدەرەوە دووبارە دابنێیت.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">هاوبەشە بۆ هەموو پرۆفایلەکان. هەموو کەناڵ، فیلم و ئەڵقەیەک دەگەڕێتەوە بۆ هاوکاتیی دەنگی سەرەوە. ڕێکخستنە پاشەکەوتکراوەکانی زووم و دەنگ دەمێننەوە. هەر کاتێک دەتوانیت یەکێکیان لە لێدەرەوە دووبارە دابنێیت.</string>
     <string name="settings_seek_step">هەنگاوی بازدان</string>
     <string name="settings_seek_step_description">گەڕانەوە و پێشخستن لە فیلم یان ئەڵقەیەکدا چەند دەبەزێت.</string>
     <string name="settings_vod_buffer">بەفەری فیلم</string>
@@ -1517,7 +1517,7 @@
     <string name="settings_line_leveling">Every channel at the same loudness</string>
     <string name="settings_line_audio_sync">Shift audio earlier or later</string>
     <string name="settings_line_output_audio_delay">Extra delay for the output playing now</string>
-    <string name="settings_line_saved_audio_sync">Delays you remembered in the player</string>
+    <string name="settings_line_saved_audio_sync">هاوبەشە بۆ هەموو پرۆفایلەکان</string>
     <string name="settings_line_audio_lang">Plays this track when the stream has it</string>
     <string name="settings_line_sub_lang">Turn on subtitles in this language</string>
     <string name="settings_line_sub_style">Size, color, position, background</string>

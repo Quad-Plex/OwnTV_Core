@@ -472,9 +472,9 @@
     <string name="settings_reset_saved_volume_confirm">Kaydedilen ses düzeyi sıfırlansın mı?</string>
     <string name="settings_reset_saved_volume_confirm_description">Her kanal, film ve bölüm varsayılan ses düzeyine döner. Kaydedilen yakınlaştırma ayarları korunur. Tek bir öğeyi istediğiniz zaman oynatıcıdan yeniden ayarlayabilirsiniz.</string>
     <string name="settings_reset_saved_audio_delay">Kaydedilen ses/görüntü eşitlemesini sıfırla</string>
-    <string name="settings_reset_saved_audio_delay_description">Oynatıcıda “Bu gecikmeyi hatırla” seçildiğinde ses eşitlemesi o kanal, film veya bölüm için kaydedilir. Sıfırlama her şeyin yeniden üstteki ayarı izlemesini sağlar.</string>
+    <string name="settings_reset_saved_audio_delay_description">Tüm profiller için ortak. Oynatıcıda “Bu gecikmeyi hatırla” seçildiğinde ses eşitlemesi o kanal, film veya bölüm için kaydedilir. Sıfırlama her şeyin yeniden üstteki ayarı izlemesini sağlar.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Kaydedilen ses/görüntü eşitlemesi sıfırlansın mı?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Her kanal, film ve bölüm üstteki ses eşitlemesine döner. Kaydedilen yakınlaştırma ve ses düzeyi korunur. Tek tek olanı istediğiniz zaman oynatıcıdan yeniden ayarlayabilirsiniz.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Tüm profiller için ortak. Her kanal, film ve bölüm üstteki ses eşitlemesine döner. Kaydedilen yakınlaştırma ve ses düzeyi korunur. Tek tek olanı istediğiniz zaman oynatıcıdan yeniden ayarlayabilirsiniz.</string>
     <string name="settings_seek_step">Atlama adımı</string>
     <string name="settings_seek_step_description">Bir filmde veya bölümde geri ve ileri sarmanın ne kadar atladığı.</string>
     <string name="settings_vod_buffer">Film arabelleği</string>
@@ -1517,7 +1517,7 @@
     <string name="settings_line_leveling">Her kanal aynı ses yüksekliğinde</string>
     <string name="settings_line_audio_sync">Sesi öne veya geriye kaydırın</string>
     <string name="settings_line_output_audio_delay">Geçerli çıkış için ek gecikme</string>
-    <string name="settings_line_saved_audio_sync">Oynatıcıda hatırlattığınız gecikmeler</string>
+    <string name="settings_line_saved_audio_sync">Tüm profiller için ortak</string>
     <string name="settings_line_audio_lang">Yayında varsa bu parçayı oynatır</string>
     <string name="settings_line_sub_lang">Bu dilde altyazıyı açın</string>
     <string name="settings_line_sub_style">Boyut, renk, konum, arka plan</string>

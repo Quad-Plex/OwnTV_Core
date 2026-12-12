@@ -470,9 +470,9 @@
     <string name="settings_reset_saved_volume_confirm">保存した音量をリセットしますか？</string>
     <string name="settings_reset_saved_volume_confirm_description">すべてのチャンネル、映画、エピソードがデフォルトの音量に戻ります。保存済みのズーム設定はそのまま残ります。個別の設定は、いつでもプレーヤーから行えます。</string>
     <string name="settings_reset_saved_audio_delay">保存したA/V同期をリセット</string>
-    <string name="settings_reset_saved_audio_delay_description">プレーヤーで「この遅延を記憶する」を選ぶと、そのチャンネル・映画・エピソードの音声同期が保存されます。リセットするとすべてが上記の設定に戻ります。</string>
+    <string name="settings_reset_saved_audio_delay_description">すべてのプロフィールで共有。プレーヤーで「この遅延を記憶する」を選ぶと、そのチャンネル・映画・エピソードの音声同期が保存されます。リセットするとすべてが上記の設定に戻ります。</string>
     <string name="settings_reset_saved_audio_delay_confirm">保存したA/V同期をリセットしますか？</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">すべてのチャンネル・映画・エピソードが上記の音声同期に戻ります。保存したズームと音量はそのままです。個別の値はいつでもプレーヤーから設定し直せます。</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">すべてのプロフィールで共有。すべてのチャンネル・映画・エピソードが上記の音声同期に戻ります。保存したズームと音量はそのままです。個別の値はいつでもプレーヤーから設定し直せます。</string>
     <string name="settings_seek_step">シークの幅</string>
     <string name="settings_seek_step_description">映画やエピソードで巻き戻し・早送りが動く長さです。</string>
     <string name="settings_vod_buffer">映画のバッファ</string>
@@ -1489,7 +1489,7 @@
     <string name="settings_line_leveling">どのチャンネルも同じ音量に</string>
     <string name="settings_line_audio_sync">音声を早めたり遅らせたりする</string>
     <string name="settings_line_output_audio_delay">現在の出力の追加遅延</string>
-    <string name="settings_line_saved_audio_sync">プレーヤーで記憶した遅延</string>
+    <string name="settings_line_saved_audio_sync">すべてのプロフィールで共有</string>
     <string name="settings_line_audio_lang">ストリームにあればこの音声を再生</string>
     <string name="settings_line_sub_lang">この言語の字幕をオンにする</string>
     <string name="settings_line_sub_style">サイズ、色、位置、背景</string>

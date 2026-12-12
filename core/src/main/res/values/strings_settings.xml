@@ -1012,11 +1012,11 @@
     <!-- Translators: Settings row that forgets every per-item audio-sync offset. -->
     <string name="settings_reset_saved_audio_delay">Reset saved audio sync</string>
     <!-- Translators: Description of the reset-saved-audio-sync row. -->
-    <string name="settings_reset_saved_audio_delay_description">Choosing \'Remember this delay\' in the player saves the audio sync for that channel, movie or episode. Reset makes everything follow the setting above again.</string>
+    <string name="settings_reset_saved_audio_delay_description">Shared by all profiles. Choosing \'Remember this delay\' in the player saves the audio sync for that channel, movie or episode. Reset makes everything follow the setting above again.</string>
     <!-- Translators: Title of the confirmation dialog for resetting saved audio sync. -->
     <string name="settings_reset_saved_audio_delay_confirm">Reset saved audio sync?</string>
     <!-- Translators: Body of the confirmation dialog for resetting saved audio sync. -->
-    <string name="settings_reset_saved_audio_delay_confirm_description">Every channel, movie and episode goes back to the audio sync above. Saved zoom and volume settings are kept. You can always set an individual one again from the player.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Shared by all profiles. Every channel, movie and episode goes back to the audio sync above. Saved zoom and volume settings are kept. You can always set an individual one again from the player.</string>
     <!-- Translators: Setting label for how far rewind/forward jumps in a movie or episode. -->
     <string name="settings_seek_step">Seek step</string>
     <!-- Translators: Description of the seek step setting. -->
@@ -2876,7 +2876,7 @@
     <!-- Translators: One-line description under a setting's name on a Settings page; keep it short, it is cut to one line. -->
     <string name="settings_line_output_audio_delay">Extra delay for the output playing now</string>
     <!-- Translators: One-line description under a setting's name on a Settings page; keep it short, it is cut to one line. -->
-    <string name="settings_line_saved_audio_sync">Delays you remembered in the player</string>
+    <string name="settings_line_saved_audio_sync">Shared by all profiles</string>
     <!-- Translators: One-line description under a setting's name on a Settings page; keep it short, it is cut to one line. -->
     <string name="settings_line_audio_lang">Plays this track when the stream has it</string>
     <!-- Translators: One-line description under a setting's name on a Settings page; keep it short, it is cut to one line. -->

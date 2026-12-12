@@ -472,9 +472,9 @@
     <string name="settings_reset_saved_volume_confirm">Gespeicherte Lautstärke zurücksetzen?</string>
     <string name="settings_reset_saved_volume_confirm_description">Jeder Kanal, jeder Film und jede Folge kehrt zur Standardlautstärke zurück. Gespeicherte Zoom-Einstellungen bleiben erhalten. Du kannst einzelne Titel jederzeit erneut im Player einstellen.</string>
     <string name="settings_reset_saved_audio_delay">Gespeicherte A/V-Synchronisierung zurücksetzen</string>
-    <string name="settings_reset_saved_audio_delay_description">Mit „Diese Verzögerung merken“ im Player wird die Audiosynchronisierung für diesen Sender, Film oder diese Folge gespeichert. Zurücksetzen lässt wieder alles der Einstellung oben folgen.</string>
+    <string name="settings_reset_saved_audio_delay_description">Für alle Profile gemeinsam. Mit „Diese Verzögerung merken“ im Player wird die Audiosynchronisierung für diesen Sender, Film oder diese Folge gespeichert. Zurücksetzen lässt wieder alles der Einstellung oben folgen.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Gespeicherte A/V-Synchronisierung zurücksetzen?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Jeder Sender, Film und jede Folge kehrt zur Audiosynchronisierung oben zurück. Gespeicherter Zoom und gespeicherte Lautstärke bleiben erhalten. Einzelne Werte lassen sich jederzeit wieder im Player setzen.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Für alle Profile gemeinsam. Jeder Sender, Film und jede Folge kehrt zur Audiosynchronisierung oben zurück. Gespeicherter Zoom und gespeicherte Lautstärke bleiben erhalten. Einzelne Werte lassen sich jederzeit wieder im Player setzen.</string>
     <string name="settings_seek_step">Sprungweite</string>
     <string name="settings_seek_step_description">Wie weit Rück- und Vorlauf in einem Film oder einer Folge springen.</string>
     <string name="settings_vod_buffer">Film-Puffer</string>
@@ -1517,7 +1517,7 @@
     <string name="settings_line_leveling">Jeder Sender gleich laut</string>
     <string name="settings_line_audio_sync">Ton früher oder später verschieben</string>
     <string name="settings_line_output_audio_delay">Zusätzliche Verzögerung für den aktuellen Ausgang</string>
-    <string name="settings_line_saved_audio_sync">Im Player gemerkte Verzögerungen</string>
+    <string name="settings_line_saved_audio_sync">Für alle Profile gemeinsam</string>
     <string name="settings_line_audio_lang">Spielt diese Spur, wenn der Stream sie hat</string>
     <string name="settings_line_sub_lang">Untertitel in dieser Sprache einschalten</string>
     <string name="settings_line_sub_style">Größe, Farbe, Position, Hintergrund</string>

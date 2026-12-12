@@ -476,9 +476,9 @@
     <string name="settings_reset_saved_volume_confirm">Resetovat uloženou hlasitost?</string>
     <string name="settings_reset_saved_volume_confirm_description">Každý kanál, film i epizoda se vrátí k výchozí hlasitosti. Uložená nastavení přiblížení zůstanou zachována. Jednotlivou položku můžete kdykoli znovu nastavit přímo v přehrávači.</string>
     <string name="settings_reset_saved_audio_delay">Resetovat uloženou synchronizaci A/V</string>
-    <string name="settings_reset_saved_audio_delay_description">Volba „Zapamatovat toto zpoždění“ v přehrávači uloží synchronizaci zvuku pro daný kanál, film nebo epizodu. Reset vrátí vše k nastavení výše.</string>
+    <string name="settings_reset_saved_audio_delay_description">Společné pro všechny profily. Volba „Zapamatovat toto zpoždění“ v přehrávači uloží synchronizaci zvuku pro daný kanál, film nebo epizodu. Reset vrátí vše k nastavení výše.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Resetovat uloženou synchronizaci A/V?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Každý kanál, film i epizoda se vrátí k synchronizaci zvuku výše. Uložené přiblížení a hlasitost zůstanou zachovány. Jednotlivou hodnotu můžete kdykoli nastavit znovu z přehrávače.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Společné pro všechny profily. Každý kanál, film i epizoda se vrátí k synchronizaci zvuku výše. Uložené přiblížení a hlasitost zůstanou zachovány. Jednotlivou hodnotu můžete kdykoli nastavit znovu z přehrávače.</string>
     <string name="settings_seek_step">Krok převíjení</string>
     <string name="settings_seek_step_description">O kolik posune převíjení vzad a vpřed ve filmu nebo epizodě.</string>
     <string name="settings_vod_buffer">Vyrovnávací paměť filmů</string>
@@ -1573,7 +1573,7 @@
     <string name="settings_line_leveling">Každý kanál stejně hlasitý</string>
     <string name="settings_line_audio_sync">Posunout zvuk dříve nebo později</string>
     <string name="settings_line_output_audio_delay">Další zpoždění pro aktuální výstup</string>
-    <string name="settings_line_saved_audio_sync">Zpoždění uložená v přehrávači</string>
+    <string name="settings_line_saved_audio_sync">Společné pro všechny profily</string>
     <string name="settings_line_audio_lang">Přehraje tuto stopu, když ji stream má</string>
     <string name="settings_line_sub_lang">Zapnout titulky v tomto jazyce</string>
     <string name="settings_line_sub_style">Velikost, barva, poloha, pozadí</string>

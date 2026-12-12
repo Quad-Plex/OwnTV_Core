@@ -472,9 +472,9 @@
     <string name="settings_reset_saved_volume_confirm">Opgeslagen volume opnieuw instellen?</string>
     <string name="settings_reset_saved_volume_confirm_description">Elk kanaal, elke film en aflevering keert terug naar het standaardvolume. Opgeslagen zoominstellingen blijven behouden. Je kunt een afzonderlijke titel altijd opnieuw instellen vanuit de speler.</string>
     <string name="settings_reset_saved_audio_delay">Opgeslagen A/V-synchronisatie opnieuw instellen</string>
-    <string name="settings_reset_saved_audio_delay_description">Als je in de speler ‘Deze vertraging onthouden’ kiest, wordt de audiosynchronisatie voor dat kanaal, die film of die aflevering opgeslagen. Opnieuw instellen laat alles weer de instelling hierboven volgen.</string>
+    <string name="settings_reset_saved_audio_delay_description">Gedeeld door alle profielen. Als je in de speler ‘Deze vertraging onthouden’ kiest, wordt de audiosynchronisatie voor dat kanaal, die film of die aflevering opgeslagen. Opnieuw instellen laat alles weer de instelling hierboven volgen.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Opgeslagen A/V-synchronisatie opnieuw instellen?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Elk kanaal, elke film en elke aflevering keert terug naar de audiosynchronisatie hierboven. Opgeslagen zoom en volume blijven behouden. Je kunt er altijd weer een afzonderlijk instellen vanuit de speler.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Gedeeld door alle profielen. Elk kanaal, elke film en elke aflevering keert terug naar de audiosynchronisatie hierboven. Opgeslagen zoom en volume blijven behouden. Je kunt er altijd weer een afzonderlijk instellen vanuit de speler.</string>
     <string name="settings_seek_step">Zoekstap</string>
     <string name="settings_seek_step_description">Hoe ver terug- en vooruitspoelen springen in een film of aflevering.</string>
     <string name="settings_vod_buffer">Filmbuffer</string>
@@ -1517,7 +1517,7 @@
     <string name="settings_line_leveling">Elke zender even luid</string>
     <string name="settings_line_audio_sync">Geluid eerder of later zetten</string>
     <string name="settings_line_output_audio_delay">Extra vertraging voor de huidige uitgang</string>
-    <string name="settings_line_saved_audio_sync">Vertragingen die je in de speler hebt onthouden</string>
+    <string name="settings_line_saved_audio_sync">Gedeeld door alle profielen</string>
     <string name="settings_line_audio_lang">Speelt dit spoor als de stream het heeft</string>
     <string name="settings_line_sub_lang">Ondertitels in deze taal aanzetten</string>
     <string name="settings_line_sub_style">Grootte, kleur, positie, achtergrond</string>

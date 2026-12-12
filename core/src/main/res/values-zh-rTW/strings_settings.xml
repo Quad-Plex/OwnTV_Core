@@ -470,9 +470,9 @@
     <string name="settings_reset_saved_volume_confirm">要重設已儲存的音量嗎？</string>
     <string name="settings_reset_saved_volume_confirm_description">所有頻道、電影與影集會恢復為預設音量。已儲存的縮放設定會保留。你隨時可以在播放器中再次個別設定某一項。</string>
     <string name="settings_reset_saved_audio_delay">重設已儲存的音訊／視訊同步</string>
-    <string name="settings_reset_saved_audio_delay_description">在播放器中選擇「記住此延遲」會為該頻道、電影或集數儲存音訊同步。重設後所有內容將重新依照上方的設定。</string>
+    <string name="settings_reset_saved_audio_delay_description">所有個人檔案共用。在播放器中選擇「記住此延遲」會為該頻道、電影或集數儲存音訊同步。重設後所有內容將重新依照上方的設定。</string>
     <string name="settings_reset_saved_audio_delay_confirm">要重設已儲存的音訊／視訊同步嗎？</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">每個頻道、電影與集數都會回到上方的音訊同步。已儲存的縮放與音量會保留。你隨時可以在播放器中重新單獨設定。</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">所有個人檔案共用。每個頻道、電影與集數都會回到上方的音訊同步。已儲存的縮放與音量會保留。你隨時可以在播放器中重新單獨設定。</string>
     <string name="settings_seek_step">快轉間隔</string>
     <string name="settings_seek_step_description">在電影或影集中，倒轉與快轉一次移動的時間長度。</string>
     <string name="settings_vod_buffer">電影緩衝</string>
@@ -1489,7 +1489,7 @@
     <string name="settings_line_leveling">所有頻道音量一致</string>
     <string name="settings_line_audio_sync">讓音訊提前或延後</string>
     <string name="settings_line_output_audio_delay">目前輸出的額外延遲</string>
-    <string name="settings_line_saved_audio_sync">你在播放器裡記住的延遲</string>
+    <string name="settings_line_saved_audio_sync">所有個人檔案共用</string>
     <string name="settings_line_audio_lang">串流裡有這條音軌時就播放它</string>
     <string name="settings_line_sub_lang">開啟此語言的字幕</string>
     <string name="settings_line_sub_style">大小、顏色、位置、背景</string>

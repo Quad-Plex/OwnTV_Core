@@ -472,9 +472,9 @@
     <string name="settings_reset_saved_volume_confirm">Återställa sparad volym?</string>
     <string name="settings_reset_saved_volume_confirm_description">Alla kanaler, filmer och avsnitt återgår till standardvolymen. Sparade zoominställningar behålls. Du kan alltid ställa in en enskild titel igen från spelaren.</string>
     <string name="settings_reset_saved_audio_delay">Återställ sparad A/V-synkronisering</string>
-    <string name="settings_reset_saved_audio_delay_description">Om du väljer ”Kom ihåg den här fördröjningen” i spelaren sparas ljudsynkroniseringen för den kanalen, filmen eller det avsnittet. Återställ gör att allt följer inställningen ovan igen.</string>
+    <string name="settings_reset_saved_audio_delay_description">Delas av alla profiler. Om du väljer ”Kom ihåg den här fördröjningen” i spelaren sparas ljudsynkroniseringen för den kanalen, filmen eller det avsnittet. Återställ gör att allt följer inställningen ovan igen.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Återställa sparad A/V-synkronisering?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Varje kanal, film och avsnitt går tillbaka till ljudsynkroniseringen ovan. Sparad zoom och volym behålls. Du kan alltid ställa in en enskild igen från spelaren.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Delas av alla profiler. Varje kanal, film och avsnitt går tillbaka till ljudsynkroniseringen ovan. Sparad zoom och volym behålls. Du kan alltid ställa in en enskild igen från spelaren.</string>
     <string name="settings_seek_step">Spolsteg</string>
     <string name="settings_seek_step_description">Hur långt spola bakåt och framåt hoppar i en film eller ett avsnitt.</string>
     <string name="settings_vod_buffer">Filmbuffert</string>
@@ -1517,7 +1517,7 @@
     <string name="settings_line_leveling">Alla kanaler lika högt</string>
     <string name="settings_line_audio_sync">Flytta ljudet tidigare eller senare</string>
     <string name="settings_line_output_audio_delay">Extra fördröjning för aktuell utgång</string>
-    <string name="settings_line_saved_audio_sync">Fördröjningar du sparat i spelaren</string>
+    <string name="settings_line_saved_audio_sync">Delas av alla profiler</string>
     <string name="settings_line_audio_lang">Spelar det här spåret när strömmen har det</string>
     <string name="settings_line_sub_lang">Slå på undertexter på det här språket</string>
     <string name="settings_line_sub_style">Storlek, färg, position, bakgrund</string>

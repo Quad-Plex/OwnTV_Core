@@ -472,9 +472,9 @@
     <string name="settings_reset_saved_volume_confirm">Nulstil gemt lydstyrke?</string>
     <string name="settings_reset_saved_volume_confirm_description">Alle kanaler, film og episoder vender tilbage til standardlydstyrken. Gemte zoomindstillinger bevares. Du kan altid indstille en enkelt af dem igen fra afspilleren.</string>
     <string name="settings_reset_saved_audio_delay">Nulstil gemt A/V-synkronisering</string>
-    <string name="settings_reset_saved_audio_delay_description">Når du vælger “Husk denne forsinkelse” i afspilleren, gemmes lydsynkroniseringen for den kanal, film eller det afsnit. Nulstil får alt til at følge indstillingen ovenfor igen.</string>
+    <string name="settings_reset_saved_audio_delay_description">Delt af alle profiler. Når du vælger “Husk denne forsinkelse” i afspilleren, gemmes lydsynkroniseringen for den kanal, film eller det afsnit. Nulstil får alt til at følge indstillingen ovenfor igen.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Nulstil gemt A/V-synkronisering?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Hver kanal, film og hvert afsnit vender tilbage til lydsynkroniseringen ovenfor. Gemt zoom og lydstyrke bevares. Du kan altid indstille en enkelt igen fra afspilleren.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Delt af alle profiler. Hver kanal, film og hvert afsnit vender tilbage til lydsynkroniseringen ovenfor. Gemt zoom og lydstyrke bevares. Du kan altid indstille en enkelt igen fra afspilleren.</string>
     <string name="settings_seek_step">Spolingstrin</string>
     <string name="settings_seek_step_description">Hvor langt spol tilbage og frem springer i en film eller episode.</string>
     <string name="settings_vod_buffer">Filmbuffer</string>
@@ -1517,7 +1517,7 @@
     <string name="settings_line_leveling">Alle kanaler med samme lydstyrke</string>
     <string name="settings_line_audio_sync">Flyt lyden tidligere eller senere</string>
     <string name="settings_line_output_audio_delay">Ekstra forsinkelse for den aktuelle udgang</string>
-    <string name="settings_line_saved_audio_sync">Forsinkelser, du har gemt i afspilleren</string>
+    <string name="settings_line_saved_audio_sync">Delt af alle profiler</string>
     <string name="settings_line_audio_lang">Afspiller dette spor, når streamen har det</string>
     <string name="settings_line_sub_lang">Slå undertekster til på dette sprog</string>
     <string name="settings_line_sub_style">Størrelse, farve, placering, baggrund</string>

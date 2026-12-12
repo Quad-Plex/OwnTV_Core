@@ -472,9 +472,9 @@
     <string name="settings_reset_saved_volume_confirm">സേവ് ചെയ്ത വോളിയം പുനഃസജ്ജമാക്കണോ?</string>
     <string name="settings_reset_saved_volume_confirm_description">എല്ലാ ചാനലുകളും സിനിമകളും എപ്പിസോഡുകളും ഡിഫോൾട്ട് വോളിയത്തിലേക്ക് മടങ്ങും. സേവ് ചെയ്ത സൂം ക്രമീകരണങ്ങൾ നിലനിർത്തും. ഒറ്റ ഇനം എപ്പോൾ വേണമെങ്കിലും പ്ലെയറിൽ നിന്ന് വീണ്ടും സജ്ജമാക്കാം.</string>
     <string name="settings_reset_saved_audio_delay">സേവ് ചെയ്ത A/V സമന്വയം പുനഃസജ്ജമാക്കുക</string>
-    <string name="settings_reset_saved_audio_delay_description">പ്ലെയറിൽ ‘ഈ കാലതാമസം ഓർത്തുവയ്ക്കുക’ തിരഞ്ഞെടുത്താൽ ആ ചാനലിനോ സിനിമയ്ക്കോ എപ്പിസോഡിനോ ഉള്ള ഓഡിയോ സമന്വയം സേവ് ചെയ്യും. പുനഃസജ്ജമാക്കിയാൽ എല്ലാം വീണ്ടും മുകളിലെ ക്രമീകരണം പിന്തുടരും.</string>
+    <string name="settings_reset_saved_audio_delay_description">എല്ലാ പ്രൊഫൈലുകൾക്കും പൊതുവായത്. പ്ലെയറിൽ ‘ഈ കാലതാമസം ഓർത്തുവയ്ക്കുക’ തിരഞ്ഞെടുത്താൽ ആ ചാനലിനോ സിനിമയ്ക്കോ എപ്പിസോഡിനോ ഉള്ള ഓഡിയോ സമന്വയം സേവ് ചെയ്യും. പുനഃസജ്ജമാക്കിയാൽ എല്ലാം വീണ്ടും മുകളിലെ ക്രമീകരണം പിന്തുടരും.</string>
     <string name="settings_reset_saved_audio_delay_confirm">സേവ് ചെയ്ത A/V സമന്വയം പുനഃസജ്ജമാക്കണോ?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">എല്ലാ ചാനലും സിനിമയും എപ്പിസോഡും മുകളിലെ ഓഡിയോ സമന്വയത്തിലേക്ക് മടങ്ങും. സേവ് ചെയ്ത സൂമും വോളിയവും നിലനിർത്തും. ഒറ്റയ്ക്കുള്ളത് എപ്പോൾ വേണമെങ്കിലും പ്ലെയറിൽ നിന്ന് വീണ്ടും സജ്ജമാക്കാം.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">എല്ലാ പ്രൊഫൈലുകൾക്കും പൊതുവായത്. എല്ലാ ചാനലും സിനിമയും എപ്പിസോഡും മുകളിലെ ഓഡിയോ സമന്വയത്തിലേക്ക് മടങ്ങും. സേവ് ചെയ്ത സൂമും വോളിയവും നിലനിർത്തും. ഒറ്റയ്ക്കുള്ളത് എപ്പോൾ വേണമെങ്കിലും പ്ലെയറിൽ നിന്ന് വീണ്ടും സജ്ജമാക്കാം.</string>
     <string name="settings_seek_step">സീക്ക് സ്റ്റെപ്പ്</string>
     <string name="settings_seek_step_description">ഒരു സിനിമയിലോ എപ്പിസോഡിലോ റിവൈൻഡും ഫോർവേഡും എത്ര ദൂരം നീങ്ങും.</string>
     <string name="settings_vod_buffer">സിനിമ ബഫർ</string>
@@ -1517,7 +1517,7 @@
     <string name="settings_line_leveling">എല്ലാ ചാനലും ഒരേ ശബ്ദത്തിൽ</string>
     <string name="settings_line_audio_sync">ഓഡിയോ മുമ്പോട്ടോ പിന്നോട്ടോ മാറ്റുക</string>
     <string name="settings_line_output_audio_delay">നിലവിലെ ഔട്ട്‌പുട്ടിന് അധിക കാലതാമസം</string>
-    <string name="settings_line_saved_audio_sync">പ്ലെയറിൽ ഓർത്തുവെച്ച കാലതാമസങ്ങൾ</string>
+    <string name="settings_line_saved_audio_sync">എല്ലാ പ്രൊഫൈലുകൾക്കും പൊതുവായത്</string>
     <string name="settings_line_audio_lang">സ്ട്രീമിൽ ഉണ്ടെങ്കിൽ ഈ ട്രാക്ക് പ്ലേ ചെയ്യും</string>
     <string name="settings_line_sub_lang">ഈ ഭാഷയിലെ സബ്ടൈറ്റിലുകൾ ഓണാക്കുക</string>
     <string name="settings_line_sub_style">വലുപ്പം, നിറം, സ്ഥാനം, പശ്ചാത്തലം</string>

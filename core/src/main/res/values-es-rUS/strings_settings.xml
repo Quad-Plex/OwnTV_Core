@@ -474,9 +474,9 @@
     <string name="settings_reset_saved_volume_confirm">¿Restablecer el volumen guardado?</string>
     <string name="settings_reset_saved_volume_confirm_description">Todos los canales, películas y episodios vuelven al volumen predeterminado. Las configuraciones de zoom guardadas se mantienen. Siempre puedes ajustar uno específico desde el reproductor.</string>
     <string name="settings_reset_saved_audio_delay">Restablecer la sincronización A/V guardada</string>
-    <string name="settings_reset_saved_audio_delay_description">Al elegir «Recordar este desfase» en el reproductor, la sincronización de audio se guarda para ese canal, película o episodio. Restablecer hace que todo vuelva a seguir el ajuste anterior.</string>
+    <string name="settings_reset_saved_audio_delay_description">Se comparte entre todos los perfiles. Al elegir «Recordar este desfase» en el reproductor, la sincronización de audio se guarda para ese canal, película o episodio. Restablecer hace que todo vuelva a seguir el ajuste anterior.</string>
     <string name="settings_reset_saved_audio_delay_confirm">¿Restablecer la sincronización A/V guardada?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Cada canal, película y episodio vuelve a la sincronización de audio anterior. Se mantienen el zoom y el volumen guardados. Siempre puedes volver a ajustar uno concreto desde el reproductor.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Se comparte entre todos los perfiles. Cada canal, película y episodio vuelve a la sincronización de audio anterior. Se mantienen el zoom y el volumen guardados. Siempre puedes volver a ajustar uno concreto desde el reproductor.</string>
     <string name="settings_seek_step">Salto de avance</string>
     <string name="settings_seek_step_description">Cuánto saltan el retroceso y el avance en una película o un episodio.</string>
     <string name="settings_vod_buffer">Búfer de películas</string>
@@ -1545,7 +1545,7 @@
     <string name="settings_line_leveling">Todos los canales con el mismo volumen</string>
     <string name="settings_line_audio_sync">Adelanta o retrasa el audio</string>
     <string name="settings_line_output_audio_delay">Retraso extra para la salida actual</string>
-    <string name="settings_line_saved_audio_sync">Retrasos que guardaste en el reproductor</string>
+    <string name="settings_line_saved_audio_sync">Se comparte entre todos los perfiles</string>
     <string name="settings_line_audio_lang">Reproduce esta pista cuando la transmisión la tiene</string>
     <string name="settings_line_sub_lang">Activa los subtítulos en este idioma</string>
     <string name="settings_line_sub_style">Tamaño, color, posición, fondo</string>

@@ -480,9 +480,9 @@
     <string name="settings_reset_saved_volume_confirm">إعادة ضبط مستوى الصوت المحفوظ؟</string>
     <string name="settings_reset_saved_volume_confirm_description">تعود كل قناة وكل فيلم وكل حلقة إلى مستوى الصوت الافتراضي. أما إعدادات التكبير المحفوظة فتبقى كما هي. يمكنك دائمًا ضبط عنصر واحد مرة أخرى من المشغّل.</string>
     <string name="settings_reset_saved_audio_delay">إعادة ضبط مزامنة الصوت المحفوظة</string>
-    <string name="settings_reset_saved_audio_delay_description">اختيار «تذكّر هذا التأخير» في المشغّل يحفظ مزامنة الصوت لتلك القناة أو الفيلم أو الحلقة. تعيد إعادة الضبط كل شيء إلى الإعداد أعلاه.</string>
+    <string name="settings_reset_saved_audio_delay_description">مشترك بين جميع الملفات الشخصية. اختيار «تذكّر هذا التأخير» في المشغّل يحفظ مزامنة الصوت لتلك القناة أو الفيلم أو الحلقة. تعيد إعادة الضبط كل شيء إلى الإعداد أعلاه.</string>
     <string name="settings_reset_saved_audio_delay_confirm">إعادة ضبط مزامنة الصوت المحفوظة؟</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">تعود كل قناة وفيلم وحلقة إلى مزامنة الصوت أعلاه. يتم الاحتفاظ بإعدادات التكبير ومستوى الصوت المحفوظة. يمكنك دائمًا ضبط واحدة منفردة مجددًا من المشغّل.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">مشترك بين جميع الملفات الشخصية. تعود كل قناة وفيلم وحلقة إلى مزامنة الصوت أعلاه. يتم الاحتفاظ بإعدادات التكبير ومستوى الصوت المحفوظة. يمكنك دائمًا ضبط واحدة منفردة مجددًا من المشغّل.</string>
     <string name="settings_seek_step">خطوة التقديم</string>
     <string name="settings_seek_step_description">المسافة التي يقفزها التقديم والإرجاع داخل فيلم أو حلقة.</string>
     <string name="settings_vod_buffer">ذاكرة التخزين المؤقت للأفلام</string>
@@ -1629,7 +1629,7 @@
     <string name="settings_line_leveling">كل القنوات بنفس الارتفاع</string>
     <string name="settings_line_audio_sync">تقديم الصوت أو تأخيره</string>
     <string name="settings_line_output_audio_delay">تأخير إضافي للمخرج الحالي</string>
-    <string name="settings_line_saved_audio_sync">التأخيرات التي حفظتها في المشغّل</string>
+    <string name="settings_line_saved_audio_sync">مشترك بين جميع الملفات الشخصية</string>
     <string name="settings_line_audio_lang">يشغّل هذا المسار إذا توفر في البث</string>
     <string name="settings_line_sub_lang">تشغيل الترجمة بهذه اللغة</string>
     <string name="settings_line_sub_style">الحجم واللون والموضع والخلفية</string>

@@ -476,9 +476,9 @@
     <string name="settings_reset_saved_volume_confirm">Сбросить сохранённую громкость?</string>
     <string name="settings_reset_saved_volume_confirm_description">Все каналы, фильмы и серии вернутся к громкости по умолчанию. Сохранённые настройки масштаба останутся. Отдельный элемент всегда можно настроить заново прямо в плеере.</string>
     <string name="settings_reset_saved_audio_delay">Сбросить сохранённую синхронизацию звука</string>
-    <string name="settings_reset_saved_audio_delay_description">Выбор «Запомнить эту задержку» в плеере сохраняет синхронизацию звука для этого канала, фильма или серии. Сброс возвращает всё к настройке выше.</string>
+    <string name="settings_reset_saved_audio_delay_description">Общее для всех профилей. Выбор «Запомнить эту задержку» в плеере сохраняет синхронизацию звука для этого канала, фильма или серии. Сброс возвращает всё к настройке выше.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Сбросить сохранённую синхронизацию звука?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Каждый канал, фильм и серия вернутся к синхронизации звука выше. Сохранённые масштаб и громкость останутся. Отдельное значение всегда можно задать заново из плеера.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Общее для всех профилей. Каждый канал, фильм и серия вернутся к синхронизации звука выше. Сохранённые масштаб и громкость останутся. Отдельное значение всегда можно задать заново из плеера.</string>
     <string name="settings_seek_step">Шаг перемотки</string>
     <string name="settings_seek_step_description">На сколько перематывают назад и вперёд в фильме или серии.</string>
     <string name="settings_vod_buffer">Буфер фильмов</string>
@@ -1573,7 +1573,7 @@
     <string name="settings_line_leveling">Все каналы одинаково громко</string>
     <string name="settings_line_audio_sync">Сдвинуть звук раньше или позже</string>
     <string name="settings_line_output_audio_delay">Доп. задержка для текущего выхода</string>
-    <string name="settings_line_saved_audio_sync">Задержки, запомненные в плеере</string>
+    <string name="settings_line_saved_audio_sync">Общее для всех профилей</string>
     <string name="settings_line_audio_lang">Включает эту дорожку, если она есть</string>
     <string name="settings_line_sub_lang">Включать субтитры на этом языке</string>
     <string name="settings_line_sub_style">Размер, цвет, положение, фон</string>

@@ -547,9 +547,9 @@
     <string name="settings_reset_saved_volume_confirm">Berrezarri gordetako bolumena?</string>
     <string name="settings_reset_saved_volume_confirm_description">Kanal, film eta atal guztiak bolumen lehenetsira itzultzen dira. Gordetako zoom-ezarpenak mantentzen dira. Banakako bat berriro ezar dezakezu edonoiz erreproduzigailutik.</string>
     <string name="settings_reset_saved_audio_delay">Berrezarri gordetako audio-sinkronizazioa</string>
-    <string name="settings_reset_saved_audio_delay_description">Erreproduzigailuan \'Gogoratu atzerapen hau\' aukeratzeak audio-sinkronizazioa gordetzen du kanal, film edo atal horretarako. Berrezartzeak dena goiko ezarpena berriro jarraitzera behartzen du.</string>
+    <string name="settings_reset_saved_audio_delay_description">Profil guztiek partekatua. Erreproduzigailuan \'Gogoratu atzerapen hau\' aukeratzeak audio-sinkronizazioa gordetzen du kanal, film edo atal horretarako. Berrezartzeak dena goiko ezarpena berriro jarraitzera behartzen du.</string>
     <string name="settings_reset_saved_audio_delay_confirm">Berrezarri gordetako audio-sinkronizazioa?</string>
-    <string name="settings_reset_saved_audio_delay_confirm_description">Kanal, film eta atal guztiak goiko audio-sinkronizaziora itzultzen dira. Gordetako zoom- eta bolumen-ezarpenak mantentzen dira. Banakako bat berriro ezar dezakezu edonoiz erreproduzigailutik.</string>
+    <string name="settings_reset_saved_audio_delay_confirm_description">Profil guztiek partekatua. Kanal, film eta atal guztiak goiko audio-sinkronizaziora itzultzen dira. Gordetako zoom- eta bolumen-ezarpenak mantentzen dira. Banakako bat berriro ezar dezakezu edonoiz erreproduzigailutik.</string>
     <string name="settings_seek_step">Bilaketa-urratsa</string>
     <string name="settings_seek_step_description">Film edo atal batean atzeratzeak eta aurreratzeak zenbat egiten duen salto.</string>
     <string name="settings_vod_buffer">Filmen bufferra</string>
@@ -582,7 +582,7 @@
     <string name="settings_audio_output_speaker">Bozgorailu integratuak</string>
     <string name="settings_audio_output_other">Entzungailuak edo USB</string>
     <string name="settings_line_output_audio_delay">Uneko irteerarako atzerapen gehigarria</string>
-    <string name="settings_line_saved_audio_sync">Erreproduzigailuan gogoratu dituzun atzerapenak</string>
+    <string name="settings_line_saved_audio_sync">Profil guztiek partekatua</string>
     <string name="settings_line_audio_lang">Pista hau erreproduzitzen du jarioak daukanean</string>
     <string name="settings_line_sub_lang">Aktibatu azpitituluak hizkuntza honetan</string>
     <string name="settings_line_sub_style">Tamaina, kolorea, kokalekua, atzealdea</string>
