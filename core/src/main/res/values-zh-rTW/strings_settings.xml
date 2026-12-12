@@ -242,7 +242,7 @@
     <string name="settings_mini_player_root_description">已停駐迷你播放器的大小和位置</string>
     <string name="settings_pip_on_leave">離開應用程式時使用子母畫面</string>
     <string name="settings_pip_on_leave_description">按首頁鍵時，影片會在小視窗中繼續播放</string>
-    <string name="settings_prefer_sdr_description">當串流同時提供 SDR 和 HDR 畫面時，播放 SDR 畫面：適合 HDR 看起來泛白或過暗的電視。僅有 HDR 的串流仍為 HDR。僅限 ExoPlayer。</string>
+    <string name="settings_prefer_sdr_description">當串流同時提供 SDR 和 HDR 畫面時，播放 SDR 畫面：適合 HDR 看起來泛白或過暗的電視。僅有 HDR 的串流仍為 HDR。適用於 ExoPlayer 和 mpv。</string>
     <string name="settings_auto_frame_rate_films">電影和影集自動影格率</string>
     <string name="settings_auto_frame_rate_films_description">在全螢幕播放電影或影集時，將電視更新率配合影片調整為 24/25/50/60 fps，並在結束時還原。</string>
     <string name="settings_auto_frame_rate_live">電視直播自動影格率</string>
@@ -984,7 +984,7 @@
     <string name="settings_move_category_keep">也保留在「<xliff:g id="name">%1$s</xliff:g>」中</string>
     <string name="settings_move_category_action">移動</string>
     <string name="settings_dns_description">使用自訂 DNS 伺服器進行網域查詢</string>
-    <string name="settings_dns_toggle_description">透過自訂 DNS 伺服器解析 OwnTV 的所有網域查詢。</string>
+    <string name="settings_dns_toggle_description">OwnTV 和 ExoPlayer 使用自訂 DNS。mpv 使用系統 DNS。</string>
     <string name="settings_dns_use_custom">使用自訂 DNS</string>
     <string name="settings_dns_server_missing">自訂 DNS 已啟用，但尚未設定伺服器。請輸入伺服器位址並選取「儲存」，或關閉此功能。</string>
     <string name="settings_dns_server">DNS 伺服器</string>

@@ -247,7 +247,7 @@
     <string name="settings_mini_player_root_description">حجم المشغّل المصغّر المُرسى وموضعه</string>
     <string name="settings_pip_on_leave">صورة داخل صورة عند مغادرة التطبيق</string>
     <string name="settings_pip_on_leave_description">يستمر تشغيل الفيديو في نافذة صغيرة عند الضغط على الرئيسية</string>
-    <string name="settings_prefer_sdr_description">عندما يوفّر البث صورة SDR وصورة HDR معًا، تُشغَّل صورة SDR: للتلفاز الذي تبدو فيه صورة HDR باهتة أو داكنة جدًا. البث الذي يوفّر HDR فقط يبقى HDR. مع ExoPlayer فقط.</string>
+    <string name="settings_prefer_sdr_description">عندما يوفّر البث صورة SDR وصورة HDR معًا، تُشغَّل صورة SDR: للتلفاز الذي تبدو فيه صورة HDR باهتة أو داكنة جدًا. البث الذي يوفّر HDR فقط يبقى HDR. يعمل مع ExoPlayer وmpv.</string>
     <string name="settings_auto_frame_rate_films">معدل الإطارات التلقائي للأفلام والمسلسلات</string>
     <string name="settings_auto_frame_rate_films_description">مطابقة معدل تحديث التلفزيون مع الفيلم أو الحلقة (24/25/50/60 إطارًا في الثانية) في وضع ملء الشاشة، واستعادته عند الخروج.</string>
     <string name="settings_auto_frame_rate_live">معدل الإطارات التلقائي للبث التلفزيوني المباشر</string>
@@ -1074,7 +1074,7 @@
     <string name="settings_move_category_keep">أبقِه أيضًا ضمن «<xliff:g id="name">%1$s</xliff:g>»</string>
     <string name="settings_move_category_action">نقل</string>
     <string name="settings_dns_description">استخدام خادم DNS مخصص لاستعلامات النطاقات</string>
-    <string name="settings_dns_toggle_description">حلّ جميع أسماء النطاقات التي يستعلم عنها OwnTV عبر خادم DNS مخصص.</string>
+    <string name="settings_dns_toggle_description">استخدم DNS مخصصًا لـ OwnTV وExoPlayer. يستخدم mpv خادم DNS الخاص بالنظام.</string>
     <string name="settings_dns_use_custom">استخدام DNS مخصص</string>
     <string name="settings_dns_server_missing">تم تمكين DNS المخصص، ولكن لم تتم تهيئة أي خادم. أدخل عنوان خادم وحدد حفظ، أو أوقف هذا الخيار.</string>
     <string name="settings_dns_server">خادم DNS</string>

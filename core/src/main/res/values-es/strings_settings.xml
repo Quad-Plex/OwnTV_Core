@@ -244,7 +244,7 @@
     <string name="settings_mini_player_root_description">Tamaño y posición del minirreproductor acoplado</string>
     <string name="settings_pip_on_leave">Imagen en imagen al salir de la app</string>
     <string name="settings_pip_on_leave_description">El vídeo sigue en una ventana pequeña al pulsar Inicio</string>
-    <string name="settings_prefer_sdr_description">Si una emisión ofrece imagen SDR y HDR, se reproduce la SDR: para televisores en los que el HDR se ve apagado o demasiado oscuro. Una emisión solo en HDR sigue en HDR. Solo ExoPlayer.</string>
+    <string name="settings_prefer_sdr_description">Si una emisión ofrece imagen SDR y HDR, se reproduce la SDR: para televisores en los que el HDR se ve apagado o demasiado oscuro. Una emisión solo en HDR sigue en HDR. Funciona con ExoPlayer y mpv.</string>
     <string name="settings_auto_frame_rate_films">Frecuencia de fotogramas automática para películas y series</string>
     <string name="settings_auto_frame_rate_films_description">Ajusta la frecuencia de refresco del televisor a la de la película o el episodio (24/25/50/60 fps) en pantalla completa, y la restaura al salir.</string>
     <string name="settings_auto_frame_rate_live">Frecuencia de fotogramas automática para TV en directo</string>
@@ -1020,7 +1020,7 @@
     <string name="settings_move_category_keep">Mantener también en «<xliff:g id="name">%1$s</xliff:g>»</string>
     <string name="settings_move_category_action">Mover</string>
     <string name="settings_dns_description">Usar un servidor DNS personalizado para las consultas de dominios</string>
-    <string name="settings_dns_toggle_description">Resolver todas las consultas de dominios de OwnTV mediante un servidor DNS personalizado.</string>
+    <string name="settings_dns_toggle_description">Usar un DNS personalizado para OwnTV y ExoPlayer. mpv usa el DNS del sistema.</string>
     <string name="settings_dns_use_custom">Usar DNS personalizado</string>
     <string name="settings_dns_server_missing">El DNS personalizado está activado, pero no hay ningún servidor configurado. Introduce la dirección de un servidor y selecciona Guardar, o desactiva esta opción.</string>
     <string name="settings_dns_server">Servidor DNS</string>

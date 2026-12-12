@@ -296,7 +296,7 @@
     <string name="settings_preview_on_ok_description">OK відтворює канал у перегляді, повторне OK відкриває його на весь екран</string>
     <string name="settings_mini_player_root">Мініплеєр</string>
     <string name="settings_mini_player_root_description">Розмір і позиція закріпленого мініплеєра</string>
-    <string name="settings_prefer_sdr_description">Коли потік пропонує і SDR, і HDR, відтворювати SDR: для телевізора, де HDR виглядає вицвілим або надто темним. Потік лише з HDR залишається HDR. Лише ExoPlayer.</string>
+    <string name="settings_prefer_sdr_description">Коли потік пропонує і SDR, і HDR, відтворювати SDR: для телевізора, де HDR виглядає вицвілим або надто темним. Потік лише з HDR залишається HDR. Працює в ExoPlayer та mpv.</string>
     <string name="settings_pip_on_leave">Картинка в картинці при виході із застосунку</string>
     <string name="settings_pip_on_leave_description">Продовжувати відео в невеликому вікні, коли ви натискаєте «Додому»</string>
     <string name="settings_auto_frame_rate_films">Автоматична частота кадрів для фільмів і серіалів</string>
@@ -1082,7 +1082,7 @@
     <string name="settings_move_category_keep">Залишити також у «<xliff:g id="name">%1$s</xliff:g>»</string>
     <string name="settings_move_category_action">Перемістити</string>
     <string name="settings_dns_description">Використовувати власний DNS-сервер для пошуку доменів</string>
-    <string name="settings_dns_toggle_description">Розв’язувати всі запити доменів OwnTV через власний DNS-сервер.</string>
+    <string name="settings_dns_toggle_description">Використовувати власний DNS для OwnTV і ExoPlayer. mpv використовує системний DNS.</string>
     <string name="settings_dns_use_custom">Використовувати власний DNS</string>
     <string name="settings_dns_server_missing">Власний DNS увімкнено, але сервер не налаштовано. Введіть адресу сервера й виберіть «Зберегти» або вимкніть цю опцію.</string>
     <string name="settings_dns_server">DNS-сервер</string>

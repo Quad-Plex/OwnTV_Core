@@ -311,7 +311,7 @@
     <string name="settings_mini_player_root_description">Ainguratutako mini erreproduzigailuaren tamaina eta kokalekua</string>
     <string name="settings_pip_on_leave">Irudi-barruko irudia aplikaziotik irtetean</string>
     <string name="settings_pip_on_leave_description">Bideoak leiho txiki batean jarraitzen du Hasiera sakatzean</string>
-    <string name="settings_prefer_sdr_description">Jario batek SDR eta HDR irudiak eskaintzen dituenean, SDR irudia erreproduzitzen da: HDRa margul edo ilunegi ikusten den telebistetarako. HDR soilik duen jarioa HDR geratzen da. ExoPlayer soilik.</string>
+    <string name="settings_prefer_sdr_description">Jario batek SDR eta HDR irudiak eskaintzen dituenean, SDR irudia erreproduzitzen da: HDRa margul edo ilunegi ikusten den telebistetarako. HDR soilik duen jarioa HDR geratzen da. ExoPlayer eta mpv erreproduzitzaileekin dabil.</string>
     <string name="settings_auto_frame_rate_films">Fotograma-maiztasun automatikoa filmetarako eta telesailetarako</string>
     <string name="settings_auto_frame_rate_films_description">Egokitu telebistaren freskatze-maiztasuna filmari edo atalari (24/25/50/60 fps) pantaila osoan, eta lehengoratu irtetean.</string>
     <string name="settings_auto_frame_rate_live">Fotograma-maiztasun automatikoa Zuzeneko telebistarako</string>
@@ -1101,7 +1101,7 @@
     <string name="settings_move_category_keep">Mantendu “<xliff:g id="name">%1$s</xliff:g>” kategorian ere</string>
     <string name="settings_move_category_action">Mugitu</string>
     <string name="settings_dns_description">Erabili DNS zerbitzari pertsonalizatu bat domeinu-bilaketetarako</string>
-    <string name="settings_dns_toggle_description">Ebatzi OwnTVren domeinu-bilaketa guztiak DNS zerbitzari pertsonalizatu baten bidez.</string>
+    <string name="settings_dns_toggle_description">Erabili DNS pertsonalizatua OwnTV eta ExoPlayer aplikazioetan. mpv-k sistemaren DNSa erabiltzen du.</string>
     <string name="settings_dns_use_custom">Erabili DNS pertsonalizatua</string>
     <string name="settings_dns_server_missing">DNS pertsonalizatua gaituta dago baina ez da zerbitzaririk konfiguratu. Idatzi zerbitzari-helbide bat eta hautatu Gorde, edo desaktibatu hau.</string>
     <string name="settings_dns_server">DNS zerbitzaria</string>

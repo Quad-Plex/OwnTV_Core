@@ -244,7 +244,7 @@
     <string name="settings_mini_player_root_description">Tamanho e posição do minirreprodutor encaixado</string>
     <string name="settings_pip_on_leave">Picture-in-picture ao sair do app</string>
     <string name="settings_pip_on_leave_description">O vídeo continua em uma janela pequena quando você pressiona Início</string>
-    <string name="settings_prefer_sdr_description">Quando um stream oferece imagem SDR e HDR, a SDR é reproduzida: para TVs em que o HDR parece desbotado ou escuro demais. Um stream só com HDR continua em HDR. Só ExoPlayer.</string>
+    <string name="settings_prefer_sdr_description">Quando um stream oferece imagem SDR e HDR, a SDR é reproduzida: para TVs em que o HDR parece desbotado ou escuro demais. Um stream só com HDR continua em HDR. Funciona com ExoPlayer e mpv.</string>
     <string name="settings_auto_frame_rate_films">Taxa de quadros automática para filmes e séries</string>
     <string name="settings_auto_frame_rate_films_description">Ajuste a taxa de atualização da TV ao filme ou episódio (24/25/50/60 fps) em tela cheia e restaure-a ao sair.</string>
     <string name="settings_auto_frame_rate_live">Taxa de quadros automática para TV ao vivo</string>
@@ -1020,7 +1020,7 @@
     <string name="settings_move_category_keep">Manter também em “<xliff:g id="name">%1$s</xliff:g>”</string>
     <string name="settings_move_category_action">Mover</string>
     <string name="settings_dns_description">Usar um servidor DNS personalizado para consultas de domínio</string>
-    <string name="settings_dns_toggle_description">Resolver todas as consultas de domínio do OwnTV por meio de um servidor DNS personalizado.</string>
+    <string name="settings_dns_toggle_description">Use DNS personalizado no OwnTV e no ExoPlayer. O mpv usa o DNS do sistema.</string>
     <string name="settings_dns_use_custom">Usar DNS personalizado</string>
     <string name="settings_dns_server_missing">O DNS personalizado está ativado, mas nenhum servidor foi configurado. Insira o endereço de um servidor e selecione Salvar ou desative esta opção.</string>
     <string name="settings_dns_server">Servidor DNS</string>

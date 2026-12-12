@@ -243,7 +243,7 @@
     <string name="settings_mini_player_root_description">Den forankrede miniafspillers størrelse og placering</string>
     <string name="settings_pip_on_leave">Billede-i-billede, når du forlader appen</string>
     <string name="settings_pip_on_leave_description">Videoen bliver ved med at spille i et lille vindue, når du trykker på Hjem</string>
-    <string name="settings_prefer_sdr_description">Når en stream har både et SDR- og et HDR-billede, afspilles SDR: til et tv, hvor HDR ser udvasket eller for mørkt ud. En stream med kun HDR forbliver HDR. Kun ExoPlayer.</string>
+    <string name="settings_prefer_sdr_description">Når en stream har både et SDR- og et HDR-billede, afspilles SDR: til et tv, hvor HDR ser udvasket eller for mørkt ud. En stream med kun HDR forbliver HDR. Virker med både ExoPlayer og mpv.</string>
     <string name="settings_auto_frame_rate_films">Automatisk billedfrekvens for film og serier</string>
     <string name="settings_auto_frame_rate_films_description">Tilpas tv\'ets opdateringshastighed til filmen eller afsnittet (24/25/50/60 fps) på fuld skærm, og gendan den ved afslutning.</string>
     <string name="settings_auto_frame_rate_live">Automatisk billedfrekvens for Live-tv</string>
@@ -1002,7 +1002,7 @@
     <string name="settings_move_category_keep">Behold også i “<xliff:g id="name">%1$s</xliff:g>”</string>
     <string name="settings_move_category_action">Flyt</string>
     <string name="settings_dns_description">Brug en brugerdefineret DNS-server til domæneopslag</string>
-    <string name="settings_dns_toggle_description">Foretag alle OwnTV-domæneopslag via en brugerdefineret DNS-server.</string>
+    <string name="settings_dns_toggle_description">Brug brugerdefineret DNS til OwnTV og ExoPlayer. mpv bruger systemets DNS.</string>
     <string name="settings_dns_use_custom">Brug brugerdefineret DNS</string>
     <string name="settings_dns_server_missing">Brugerdefineret DNS er aktiveret, men der er ikke konfigureret nogen server. Indtast en serveradresse, og vælg Gem, eller slå funktionen fra.</string>
     <string name="settings_dns_server">DNS-server</string>
