@@ -57,7 +57,7 @@ koin = "4.2.2"
 # OkHttp 5 is a KMP module: Android consumers resolve to `okhttp-android`, which carries the
 # Android platform support (TLS socket adapter, cert chain cleaner) and consumer R8 rules.
 # Brings Happy Eyeballs (fastFallback) on by default — parallel IPv4/IPv6 connect.
-okhttp = "5.5.0"
+okhttp = "5.5.1"
 # QR generation for the Remote (companion) add-source flow — pure-Java, offline, no Android deps.
 zxing = "3.5.4"
 # Charset detection for local subtitle files — tiny, pure-Java
