@@ -62,7 +62,7 @@ okhttp = "5.5.1"
 zxing = "3.5.4"
 # Charset detection for local subtitle files — tiny, pure-Java
 # Mozilla universalchardet port; local .srt files are frequently Windows-125x, not UTF-8.
-juniversalchardet = "2.5.0"
+juniversalchardet = "2.5.2"
 # XZ-compressed XMLTV guides (`.xml.xz`) — pure Java, no Android deps.
 xz = "1.12"
 
