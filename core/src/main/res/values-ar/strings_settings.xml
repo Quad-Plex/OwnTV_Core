@@ -1810,7 +1810,7 @@
     <string name="settings_help_edit_from_phone">يفتح قائمة التشغيل هذه في متصفح على هاتف أو جهاز لوحي أو كمبيوتر على شبكة Wi-Fi نفسها. لا تُعرض هناك أبدًا كلمات المرور وعناوين MAC وعناوين قوائم M3U: اتركها فارغة للاحتفاظ بها. ما ترسله يملأ هذه الشاشة، ولا يتغير شيء حتى تضغط حفظ.</string>
     <string name="settings_key_stop_back">إيقاف والرجوع</string>
     <string name="settings_source_type">النوع</string>
-    <string name="settings_line_source_type">Xtream أو M3U أو بوابة Stalker أو Jellyfin</string>
+    <string name="settings_line_source_type">Xtream أو M3U أو بوابة Stalker أو Jellyfin أو WebDAV أو SMB</string>
     <string name="settings_choose_local_file">اختيار ملف محلي…</string>
     <string name="settings_line_local_file">‏.m3u أو .m3u8 على هذا التلفاز</string>
     <string name="settings_form_optional">اختياري</string>
@@ -1981,4 +1981,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">تخطي المقدمة والملخص والشارة</string>
     <string name="settings_theintrodb_contribute">لا يضم TheIntroDB كل الأفلام والمسلسلات: يضيف المشاهدون الأوقات. إن كان أحدها ناقصًا فيمكنك إضافته بنفسك — سجّل الدخول إلى theintrodb.org وأرسل الأوقات، ليحصل الجميع على زر التخطي.</string>
+    <string name="settings_verify_mpv_certificates">التحقق من الشهادات في mpv</string>
 </resources>

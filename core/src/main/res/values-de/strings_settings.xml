@@ -1674,7 +1674,7 @@
     <string name="settings_help_edit_from_phone">Öffnet diese Playlist in einem Browser auf einem Handy, Tablet oder Computer im selben WLAN. Passwörter, MAC-Adressen und M3U-Playlist-Adressen werden dort nie angezeigt: Leer lassen behält sie. Was du sendest, füllt diesen Bildschirm, und nichts ändert sich, bevor du Speichern drückst.</string>
     <string name="settings_key_stop_back">Stoppen und zurück</string>
     <string name="settings_source_type">Typ</string>
-    <string name="settings_line_source_type">Xtream, M3U, Stalker-Portal oder Jellyfin</string>
+    <string name="settings_line_source_type">Xtream, M3U, Stalker-Portal, Jellyfin, WebDAV oder SMB</string>
     <string name="settings_choose_local_file">Lokale Datei wählen…</string>
     <string name="settings_line_local_file">.m3u oder .m3u8 auf diesem Fernseher</string>
     <string name="settings_form_optional">Optional</string>
@@ -1821,4 +1821,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">Intro, Rückblick und Abspann überspringen</string>
     <string name="settings_theintrodb_contribute">TheIntroDB hat nicht jeden Film und jede Serie: Die Zeiten tragen Zuschauer ein. Fehlt einer, kannst du ihn selbst ergänzen – melde dich auf theintrodb.org an und trage die Zeiten ein, dann bekommt jeder die Überspringen-Schaltfläche.</string>
+    <string name="settings_verify_mpv_certificates">Zertifikate in mpv prüfen</string>
 </resources>

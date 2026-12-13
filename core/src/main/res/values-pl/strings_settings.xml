@@ -1742,7 +1742,7 @@
     <string name="settings_help_edit_from_phone">Otwiera tę playlistę w przeglądarce na telefonie, tablecie lub komputerze w tej samej sieci Wi-Fi. Hasła, adresy MAC i adresy playlist M3U nigdy nie są tam pokazywane: zostaw je puste, aby je zachować. To, co wyślesz, wypełni ten ekran, a nic się nie zmieni, dopóki nie naciśniesz Zapisz.</string>
     <string name="settings_key_stop_back">Zatrzymaj i wróć</string>
     <string name="settings_source_type">Typ</string>
-    <string name="settings_line_source_type">Xtream, M3U, portal Stalker lub Jellyfin</string>
+    <string name="settings_line_source_type">Xtream, M3U, portal Stalker, Jellyfin, WebDAV lub SMB</string>
     <string name="settings_choose_local_file">Wybierz plik lokalny…</string>
     <string name="settings_line_local_file">.m3u lub .m3u8 na tym telewizorze</string>
     <string name="settings_form_optional">Opcjonalne</string>
@@ -1901,4 +1901,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">Pomijanie czołówki, streszczenia i napisów</string>
     <string name="settings_theintrodb_contribute">TheIntroDB nie ma wszystkich filmów i seriali: czasy dodają widzowie. Jeśli czegoś brakuje, możesz to dodać sam – zaloguj się na theintrodb.org i prześlij czasy, a wszyscy dostaną przycisk pomijania.</string>
+    <string name="settings_verify_mpv_certificates">Sprawdzaj certyfikaty w mpv</string>
 </resources>

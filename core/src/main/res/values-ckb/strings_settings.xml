@@ -1674,7 +1674,7 @@
     <string name="settings_help_edit_from_phone">Opens this playlist in a browser on a phone, tablet or computer on the same Wi-Fi. Passwords, MAC addresses and M3U playlist addresses are never shown there: leave them empty to keep them. What you send fills this screen, and nothing changes until you press Save.</string>
     <string name="settings_key_stop_back">Stop and go back</string>
     <string name="settings_source_type">Type</string>
-    <string name="settings_line_source_type">Xtream، M3U، دەروازەی Stalker یان Jellyfin</string>
+    <string name="settings_line_source_type">Xtream، M3U، دەروازەی Stalker، Jellyfin، WebDAV یان SMB</string>
     <string name="settings_choose_local_file">Choose a local file…</string>
     <string name="settings_line_local_file">.m3u or .m3u8 on this TV</string>
     <string name="settings_form_optional">Optional</string>
@@ -1821,4 +1821,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">تێپەڕاندنی پێشەکی، کورتە و ناوی بەشداران</string>
     <string name="settings_theintrodb_contribute">TheIntroDB هەموو فیلم و زنجیرەیەکی تێدا نییە: کاتەکان بینەران زیادیان دەکەن. ئەگەر یەکێک نەبوو، دەتوانیت خۆت زیادی بکەیت — لە theintrodb.org بچۆ ژوورەوە و کاتەکان بنێرە، ئیتر هەمووان دوگمەی تێپەڕاندن وەردەگرن.</string>
+    <string name="settings_verify_mpv_certificates">پشکنینی بڕوانامەکان لە mpv</string>
 </resources>

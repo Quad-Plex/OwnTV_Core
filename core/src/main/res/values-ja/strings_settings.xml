@@ -1640,7 +1640,7 @@
     <string name="settings_help_edit_from_phone">同じ Wi-Fi にあるスマートフォン、タブレット、パソコンのブラウザでこのプレイリストを開きます。パスワード、MAC アドレス、M3U プレイリストのアドレスはそこには表示されません。空欄のままにすると保持されます。送信した内容はこの画面に入力され、「保存」を押すまで何も変わりません。</string>
     <string name="settings_key_stop_back">停止して戻る</string>
     <string name="settings_source_type">種類</string>
-    <string name="settings_line_source_type">Xtream、M3U、Stalker ポータル、Jellyfin</string>
+    <string name="settings_line_source_type">Xtream、M3U、Stalker ポータル、Jellyfin、WebDAV、SMB</string>
     <string name="settings_choose_local_file">ローカルファイルを選ぶ…</string>
     <string name="settings_line_local_file">このテレビ上の .m3u または .m3u8</string>
     <string name="settings_form_optional">任意</string>
@@ -1781,4 +1781,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">イントロ、あらすじ、クレジットをスキップ</string>
     <string name="settings_theintrodb_contribute">TheIntroDB にはすべての映画やシリーズがあるわけではありません。時間は視聴者が追加しています。足りない作品は自分で追加できます。theintrodb.org にサインインして時間を送信すると、みんながスキップボタンを使えるようになります。</string>
+    <string name="settings_verify_mpv_certificates">mpv で証明書を検証</string>
 </resources>

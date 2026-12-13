@@ -1674,7 +1674,7 @@
     <string name="settings_help_edit_from_phone">Bu oynatma listesini aynı Wi-Fi ağındaki bir telefon, tablet veya bilgisayarın tarayıcısında açar. Parolalar, MAC adresleri ve M3U liste adresleri orada asla gösterilmez: korumak için boş bırakın. Gönderdikleriniz bu ekranı doldurur ve siz Kaydet’e basana kadar hiçbir şey değişmez.</string>
     <string name="settings_key_stop_back">Durdur ve geri dön</string>
     <string name="settings_source_type">Tür</string>
-    <string name="settings_line_source_type">Xtream, M3U, Stalker portalı veya Jellyfin</string>
+    <string name="settings_line_source_type">Xtream, M3U, Stalker portalı, Jellyfin, WebDAV veya SMB</string>
     <string name="settings_choose_local_file">Yerel dosya seç…</string>
     <string name="settings_line_local_file">Bu TV’deki .m3u veya .m3u8</string>
     <string name="settings_form_optional">İsteğe bağlı</string>
@@ -1821,4 +1821,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">Giriş, özet ve jeneriği atla</string>
     <string name="settings_theintrodb_contribute">TheIntroDB’de her film ve dizi yok: süreleri izleyiciler ekliyor. Eksik biri varsa kendin ekleyebilirsin; theintrodb.org’da oturum açıp süreleri gönder, herkes atla düğmesini alsın.</string>
+    <string name="settings_verify_mpv_certificates">mpv sertifikalarını doğrula</string>
 </resources>

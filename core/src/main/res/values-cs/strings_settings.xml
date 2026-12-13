@@ -1742,7 +1742,7 @@
     <string name="settings_help_edit_from_phone">Otevře tento playlist v prohlížeči na telefonu, tabletu nebo počítači ve stejné síti Wi-Fi. Hesla, adresy MAC a adresy playlistů M3U se tam nikdy nezobrazují: nechte je prázdné, aby zůstaly. Co odešlete, vyplní tuto obrazovku, a nic se nezmění, dokud nestisknete Uložit.</string>
     <string name="settings_key_stop_back">Zastavit a zpět</string>
     <string name="settings_source_type">Typ</string>
-    <string name="settings_line_source_type">Xtream, M3U, portál Stalker nebo Jellyfin</string>
+    <string name="settings_line_source_type">Xtream, M3U, portál Stalker, Jellyfin, WebDAV nebo SMB</string>
     <string name="settings_choose_local_file">Vybrat místní soubor…</string>
     <string name="settings_line_local_file">.m3u nebo .m3u8 v této televizi</string>
     <string name="settings_form_optional">Volitelné</string>
@@ -1901,4 +1901,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">Přeskakování úvodu, shrnutí a titulků</string>
     <string name="settings_theintrodb_contribute">TheIntroDB nemá všechny filmy a seriály: časy přidávají diváci. Pokud nějaký chybí, můžete ho přidat sami – přihlaste se na theintrodb.org a odešlete časy, a všichni dostanou tlačítko přeskočení.</string>
+    <string name="settings_verify_mpv_certificates">Ověřovat certifikáty v mpv</string>
 </resources>

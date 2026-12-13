@@ -1674,7 +1674,7 @@
     <string name="settings_help_edit_from_phone">Megnyitja ezt a lejátszási listát egy böngészőben egy telefonon, táblagépen vagy számítógépen ugyanazon a Wi-Fi-n. A jelszavak, MAC-címek és M3U-listacímek ott soha nem jelennek meg: hagyd őket üresen a megtartásukhoz. Amit elküldesz, kitölti ezt a képernyőt, és semmi sem változik, amíg meg nem nyomod a Mentés gombot.</string>
     <string name="settings_key_stop_back">Leállítás és vissza</string>
     <string name="settings_source_type">Típus</string>
-    <string name="settings_line_source_type">Xtream, M3U, Stalker-portál vagy Jellyfin</string>
+    <string name="settings_line_source_type">Xtream, M3U, Stalker-portál, Jellyfin, WebDAV vagy SMB</string>
     <string name="settings_choose_local_file">Helyi fájl kiválasztása…</string>
     <string name="settings_line_local_file">.m3u vagy .m3u8 ezen a tévén</string>
     <string name="settings_form_optional">Nem kötelező</string>
@@ -1821,4 +1821,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">Intró, összefoglaló és stáblista kihagyása</string>
     <string name="settings_theintrodb_contribute">A TheIntroDB nem tartalmaz minden filmet és sorozatot: az időpontokat nézők adják hozzá. Ha valami hiányzik, te is hozzáadhatod – jelentkezz be a theintrodb.org oldalon és küldd be az időpontokat, így mindenki megkapja a kihagyás gombot.</string>
+    <string name="settings_verify_mpv_certificates">Tanúsítványok ellenőrzése az mpv-ben</string>
 </resources>

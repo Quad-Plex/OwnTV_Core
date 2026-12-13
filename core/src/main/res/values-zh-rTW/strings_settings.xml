@@ -1640,7 +1640,7 @@
     <string name="settings_help_edit_from_phone">在同一 Wi-Fi 下的手機、平板或電腦瀏覽器中開啟此播放清單。密碼、MAC 位址和 M3U 播放清單位址絕不會顯示在那裡：留空即可保留。你傳送的內容會填入此畫面，在你按「儲存」之前不會有任何變更。</string>
     <string name="settings_key_stop_back">停止並返回</string>
     <string name="settings_source_type">類型</string>
-    <string name="settings_line_source_type">Xtream、M3U、Stalker 入口網站或 Jellyfin</string>
+    <string name="settings_line_source_type">Xtream、M3U、Stalker 入口網站、Jellyfin、WebDAV 或 SMB</string>
     <string name="settings_choose_local_file">選擇本機檔案…</string>
     <string name="settings_line_local_file">這台電視上的 .m3u 或 .m3u8</string>
     <string name="settings_form_optional">選填</string>
@@ -1781,4 +1781,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">略過片頭、前情提要和片尾</string>
     <string name="settings_theintrodb_contribute">TheIntroDB 並未收錄所有電影和劇集：時間由觀眾新增。如有缺漏，你也可以自己新增——登入 theintrodb.org 並提交時間，所有人都能使用略過按鈕。</string>
+    <string name="settings_verify_mpv_certificates">在 mpv 中驗證憑證</string>
 </resources>

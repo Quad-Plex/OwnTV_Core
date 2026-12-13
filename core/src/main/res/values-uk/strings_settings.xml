@@ -1742,7 +1742,7 @@
     <string name="settings_help_edit_from_phone">Відкриває цей плейлист у браузері на телефоні, планшеті чи комп’ютері в тій самій мережі Wi-Fi. Паролі, MAC-адреси й адреси плейлистів M3U там ніколи не показуються: залиште їх порожніми, щоб зберегти. Те, що ви надсилаєте, заповнює цей екран, і нічого не змінюється, доки ви не натиснете «Зберегти».</string>
     <string name="settings_key_stop_back">Зупинити й повернутися</string>
     <string name="settings_source_type">Тип</string>
-    <string name="settings_line_source_type">Xtream, M3U, портал Stalker або Jellyfin</string>
+    <string name="settings_line_source_type">Xtream, M3U, портал Stalker, Jellyfin, WebDAV або SMB</string>
     <string name="settings_choose_local_file">Вибрати локальний файл…</string>
     <string name="settings_line_local_file">.m3u або .m3u8 на цьому телевізорі</string>
     <string name="settings_form_optional">Необов’язково</string>
@@ -1901,4 +1901,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">Пропуск заставки, переказу й титрів</string>
     <string name="settings_theintrodb_contribute">У TheIntroDB є не всі фільми й серіали: час додають глядачі. Якщо чогось бракує, ви можете додати самі — увійдіть на theintrodb.org і надішліть час, і кнопка пропуску з’явиться в усіх.</string>
+    <string name="settings_verify_mpv_certificates">Перевіряти сертифікати в mpv</string>
 </resources>

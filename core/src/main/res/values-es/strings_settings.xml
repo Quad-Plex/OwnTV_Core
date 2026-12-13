@@ -1708,7 +1708,7 @@
     <string name="settings_help_edit_from_phone">Abre esta lista en un navegador de un teléfono, tableta u ordenador en la misma red Wi-Fi. Las contraseñas, las direcciones MAC y las direcciones de listas M3U nunca se muestran allí: déjalas vacías para conservarlas. Lo que envíes rellena esta pantalla, y nada cambia hasta que pulses Guardar.</string>
     <string name="settings_key_stop_back">Detener y volver</string>
     <string name="settings_source_type">Tipo</string>
-    <string name="settings_line_source_type">Xtream, M3U, portal Stalker o Jellyfin</string>
+    <string name="settings_line_source_type">Xtream, M3U, portal Stalker, Jellyfin, WebDAV o SMB</string>
     <string name="settings_choose_local_file">Elegir un archivo local…</string>
     <string name="settings_line_local_file">.m3u o .m3u8 en esta tele</string>
     <string name="settings_form_optional">Opcional</string>
@@ -1861,4 +1861,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">Saltar intro, resumen y créditos</string>
     <string name="settings_theintrodb_contribute">TheIntroDB no tiene todas las películas y series: los tiempos los añaden los espectadores. Si falta alguno, puedes añadirlo tú: inicia sesión en theintrodb.org y envía los tiempos, y todos tendrán el botón Saltar.</string>
+    <string name="settings_verify_mpv_certificates">Comprobar certificados en mpv</string>
 </resources>

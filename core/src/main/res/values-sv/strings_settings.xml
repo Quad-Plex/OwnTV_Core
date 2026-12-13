@@ -1674,7 +1674,7 @@
     <string name="settings_help_edit_from_phone">Öppnar den här spellistan i en webbläsare på en telefon, surfplatta eller dator i samma wifi. Lösenord, MAC-adresser och adresser till M3U-spellistor visas aldrig där: lämna dem tomma för att behålla dem. Det du skickar fyller den här skärmen, och inget ändras förrän du trycker på Spara.</string>
     <string name="settings_key_stop_back">Stoppa och gå tillbaka</string>
     <string name="settings_source_type">Typ</string>
-    <string name="settings_line_source_type">Xtream, M3U, Stalker-portal eller Jellyfin</string>
+    <string name="settings_line_source_type">Xtream, M3U, Stalker-portal, Jellyfin, WebDAV eller SMB</string>
     <string name="settings_choose_local_file">Välj en lokal fil…</string>
     <string name="settings_line_local_file">.m3u eller .m3u8 på den här tv:n</string>
     <string name="settings_form_optional">Valfritt</string>
@@ -1821,4 +1821,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">Hoppa över intro, sammanfattning och eftertexter</string>
     <string name="settings_theintrodb_contribute">TheIntroDB har inte alla filmer och serier: tiderna läggs till av tittare. Saknas en kan du lägga till den själv – logga in på theintrodb.org och skicka in tiderna, så får alla hoppa över-knappen.</string>
+    <string name="settings_verify_mpv_certificates">Verifiera certifikat i mpv</string>
 </resources>

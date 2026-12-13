@@ -1674,7 +1674,7 @@
     <string name="settings_help_edit_from_phone">একই Wi-Fi-তে থাকা কোনো ফোন, ট্যাবলেট বা কম্পিউটারের ব্রাউজারে এই প্লেলিস্ট খোলে। পাসওয়ার্ড, MAC ঠিকানা ও M3U প্লেলিস্টের ঠিকানা সেখানে কখনো দেখানো হয় না: রাখতে চাইলে খালি রাখুন। আপনি যা পাঠান তা এই স্ক্রিন ভরে দেয়, আর সংরক্ষণ করুন চাপার আগে কিছুই বদলায় না।</string>
     <string name="settings_key_stop_back">থামান ও ফিরে যান</string>
     <string name="settings_source_type">ধরন</string>
-    <string name="settings_line_source_type">Xtream, M3U, Stalker পোর্টাল বা Jellyfin</string>
+    <string name="settings_line_source_type">Xtream, M3U, Stalker পোর্টাল, Jellyfin, WebDAV বা SMB</string>
     <string name="settings_choose_local_file">লোকাল ফাইল বাছুন…</string>
     <string name="settings_line_local_file">এই টিভিতে .m3u বা .m3u8</string>
     <string name="settings_form_optional">ঐচ্ছিক</string>
@@ -1821,4 +1821,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">ইন্ট্রো, রিক্যাপ ও ক্রেডিট বাদ দিন</string>
     <string name="settings_theintrodb_contribute">TheIntroDB-তে সব সিনেমা ও সিরিজ নেই: সময়গুলো দর্শকেরা যোগ করেন। কোনোটি না থাকলে আপনি নিজেই যোগ করতে পারেন — theintrodb.org-এ সাইন ইন করে সময় জমা দিন, তাহলে সবাই বাদ দেওয়ার বোতাম পাবে।</string>
+    <string name="settings_verify_mpv_certificates">mpv-তে সার্টিফিকেট যাচাই করুন</string>
 </resources>

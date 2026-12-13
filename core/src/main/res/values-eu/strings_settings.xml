@@ -1772,7 +1772,7 @@
     <string name="settings_help_edit_from_phone">Erreprodukzio-zerrenda hau Wi-Fi sare bereko telefono, tableta edo ordenagailu bateko arakatzailean irekitzen du. Pasahitzak, MAC helbideak eta M3U zerrenden helbideak ez dira inoiz han erakusten: utzi hutsik gordetzeko. Bidaltzen duzunak pantaila hau betetzen du, eta ez da ezer aldatzen Gorde sakatu arte.</string>
     <string name="settings_key_stop_back">Gelditu eta itzuli</string>
     <string name="settings_source_type">Mota</string>
-    <string name="settings_line_source_type">Xtream, M3U, Stalker ataria edo Jellyfin</string>
+    <string name="settings_line_source_type">Xtream, M3U, Stalker ataria, Jellyfin, WebDAV edo SMB</string>
     <string name="settings_choose_local_file">Aukeratu tokiko fitxategi bat…</string>
     <string name="settings_line_local_file">.m3u edo .m3u8 telebista honetan</string>
     <string name="settings_form_optional">Aukerakoa</string>
@@ -1821,4 +1821,5 @@
     <string name="settings_theintrodb">TheIntroDB</string>
     <string name="settings_theintrodb_root_description">Saltatu sarrera, laburpena eta kredituak</string>
     <string name="settings_theintrodb_contribute">TheIntroDBk ez ditu film eta serie guztiak: ikusleek gehitzen dituzte denborak. Bat falta bada, zuk zeuk gehi dezakezu: hasi saioa theintrodb.org gunean eta bidali denborak, eta denek izango dute saltatzeko botoia.</string>
+    <string name="settings_verify_mpv_certificates">Egiaztatu ziurtagiriak mpv-n</string>
 </resources>

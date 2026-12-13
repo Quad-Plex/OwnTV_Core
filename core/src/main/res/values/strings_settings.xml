@@ -3172,7 +3172,7 @@
     <!-- Translators: Row on the Add source form: Xtream, M3U or Stalker. -->
     <string name="settings_source_type">Type</string>
     <!-- Translators: Line under Type on the Add source form. -->
-    <string name="settings_line_source_type">Xtream, M3U, Stalker portal or Jellyfin</string>
+    <string name="settings_line_source_type">Xtream, M3U, Stalker portal, Jellyfin, WebDAV or SMB</string>
     <!-- Translators: Row on the M3U form: pick a playlist file stored on the TV. -->
     <string name="settings_choose_local_file">Choose a local file…</string>
     <!-- Translators: Line under Choose a local file. -->
@@ -3447,4 +3447,6 @@
     <string name="settings_theintrodb_root_description">Skip intro, recap and credits</string>
     <!-- Translators: Note under the TheIntroDB logo and in the Check TheIntroDB result. theintrodb.org is a web address: keep it. -->
     <string name="settings_theintrodb_contribute">TheIntroDB doesn’t have every film and series: its times are added by viewers. If one is missing, you can add it yourself — sign in at theintrodb.org and submit the times, and everyone watching it gets the skip button.</string>
+    <!-- Translators: Switch in Settings › Network. When on, the mpv player refuses HTTPS streams whose security certificate the device does not trust. mpv is a player name: keep it. -->
+    <string name="settings_verify_mpv_certificates">Check certificates on mpv</string>
 </resources>
